@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv*/
+venv/
+
+# VS Code
+.vscode/
+
+# Ambiente e credenciais
+.env
+.env.*
+*.secret
+
+# Logs e arquivos temporários
+*.log
+*.tmp
