@@ -1,5 +1,7 @@
 # VOZ-
 
+![Interface do assistente VOZ](img.png)
+
 Assistente de voz para Windows em português. Reconhece fala com SpeechRecognition, interpreta comandos com Ollama (e regras locais como fallback), executa ações permitidas e responde por voz.
 
 ## Recursos
